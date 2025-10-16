@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>fig_{idx_img}</title>
+    <style>
+      html, body {
+        box-sizing: border-box;
+        display: flow-root;
+        height: 100%;
+        margin: 0;
+        padding: 0;
+      }
+    </style>
+<script type="text/javascript" src="https://cdn.bokeh.org/bokeh/release/bokeh-3.8.0.min.js"></script>
+<script type="text/javascript">
+Bokeh.set_log_level("info");
+</script>
+  </head>
+  <body>
+    <div id="e5a61a32-f746-40f8-8af3-9314f89aabaa" data-root-id="p2776" style="display: contents;"></div>
+  
+    <script type="application/json" id="fb631930-6533-4705-88f2-55068df2e5c7">
+      {"c826aed6-abb3-4750-acbf-83b04c398509":{"version":"3.8.0","title":"Bokeh Application","config":{"type":"object","name":"DocumentConfig","id":"p2814","attributes":{"notifications":{"type":"object","name":"Notifications","id":"p2815"}}},"roots":[{"type":"object","name":"Figure","id":"p2776","attributes":{"x_range":{"type":"object","name":"Range1d","id":"p2785","attributes":{"end":23}},"y_range":{"type":"object","name":"Range1d","id":"p2786","attributes":{"end":25}},"x_scale":{"type":"object","name":"LinearScale","id":"p2787"},"y_scale":{"type":"object","name":"LinearScale","id":"p2788"},"title":{"type":"object","name":"Title","id":"p2783"},"renderers":[{"type":"object","name":"GlyphRenderer","id":"p2801","attributes":{"data_source":{"type":"object","name":"ColumnDataSource","id":"p2789","attributes":{"selected":{"type":"object","name":"Selection","id":"p2790","attributes":{"indices":[],"line_indices":[]}},"selection_policy":{"type":"object","name":"UnionRenderers","id":"p2791"},"data":{"type":"map","entries":[["image",[{"type":"ndarray","array":{"type":"bytes","data":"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"},"shape":[25,23],"dtype":"float32","order":"little"}]]]}}},"view":{"type":"object","name":"CDSView","id":"p2802","attributes":{"filter":{"type":"object","name":"AllIndices","id":"p2803"}}},"glyph":{"type":"object","name":"Image","id":"p2792","attributes":{"x":{"type":"value","value":0},"y":{"type":"value","value":0},"dw":{"type":"value","value":23},"dh":{"type":"value","value":25},"image":{"type":"field","field":"image"},"color_mapper":{"type":"object","name":"LinearColorMapper","id":"p2793","attributes":{"palette":["#000000","#252525","#525252","#737373","#969696","#bdbdbd","#d9d9d9","#f0f0f0","#ffffff"]}}}},"nonselection_glyph":{"type":"object","name":"Image","id":"p2795","attributes":{"x":{"type":"value","value":0},"y":{"type":"value","value":0},"dw":{"type":"value","value":23},"dh":{"type":"value","value":25},"global_alpha":{"type":"value","value":0.1},"image":{"type":"field","field":"image"},"color_mapper":{"type":"object","name":"LinearColorMapper","id":"p2796","attributes":{"palette":["#000000","#252525","#525252","#737373","#969696","#bdbdbd","#d9d9d9","#f0f0f0","#ffffff"]}}}},"muted_glyph":{"type":"object","name":"Image","id":"p2798","attributes":{"x":{"type":"value","value":0},"y":{"type":"value","value":0},"dw":{"type":"value","value":23},"dh":{"type":"value","value":25},"global_alpha":{"type":"value","value":0.2},"image":{"type":"field","field":"image"},"color_mapper":{"type":"object","name":"LinearColorMapper","id":"p2799","attributes":{"palette":["#000000","#252525","#525252","#737373","#969696","#bdbdbd","#d9d9d9","#f0f0f0","#ffffff"]}}}}}}],"toolbar":{"type":"object","name":"Toolbar","id":"p2784"},"left":[{"type":"object","name":"LinearAxis","id":"p2809","attributes":{"ticker":{"type":"object","name":"FixedTicker","id":"p2813","attributes":{"ticks":{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAC/y3FMQqAIBiA0X9wbHJwaAgkQiKiMlO3PFpH7RiNUX5veSKf+/yTh1WpN6zZcMsdW+55YMcjTzzzUr9W3tjzzoEPjpw4lxcCbGNZyAAAAA=="},"shape":[25],"dtype":"float64","order":"little"},"minor_ticks":[]}},"formatter":{"type":"object","name":"BasicTickFormatter","id":"p2811"},"axis_label":"translation tokens","major_label_overrides":{"type":"map","entries":[[0.5,"_EOS_"],[1.5,"."],[2.5,"yekaterinburg"],[3.5,"in"],[4.5,"located"],[5.5,"is"],[6.5,"zagreb"],[7.5,"apartment"],[8.5,","],[9.5,"moscow"],[10.5,"in"],[11.5,"station"],[12.5,"railway"],[13.5,"moscow"],[14.5,"is"],[15.5,"square"],[16.5,"union"],[17.5,"-"],[18.5,"skaya"],[19.5,"-"],[20.5,"saint"],[21.5,"place"],[22.5,"ive"],[23.5,"apartment"],[24.5,"_BOS_"]]},"major_label_policy":{"type":"object","name":"AllLabels","id":"p2812"}}}],"above":[{"type":"object","name":"LinearAxis","id":"p2804","attributes":{"ticker":{"type":"object","name":"FixedTicker","id":"p2808","attributes":{"ticks":{"type":"ndarray","array":{"type":"bytes","data":"H4sIAAEAAAAC/y3FMQqAIBiA0X9obGpwaAgkRCSksnTVo3VUj9EY5veWJ9LU/CcvD6U/8sSKZ15Y88qGLTve2PPefw4+OfDFN0dO5QO23uw7uAAAAA=="},"shape":[23],"dtype":"float64","order":"little"},"minor_ticks":[]}},"formatter":{"type":"object","name":"BasicTickFormatter","id":"p2806"},"axis_label":"source tokens","major_label_orientation":45,"major_label_overrides":{"type":"map","entries":[[0.5,"_BOS_"],[1.5,"\u0430\u043f\u0430\u0440\u0442\u0430\u043c\u0435\u043d\u0442\u044b"],[2.5,"mo@@"],[3.5,"s@@"],[4.5,"co@@"],[5.5,"w"],[6.5,"point"],[7.5,"-"],[8.5,"loft"],[9.5,"red"],[10.5,"square"],[11.5,"\u043d\u0430\u0445\u043e\u0434\u044f\u0442\u0441\u044f"],[12.5,"\u0432"],[13.5,"\u043c\u043e\u0441\u043a\u0432\u0435"],[14.5,","],[15.5,"\u0432"],[16.5,"200"],[17.5,"\u043c\u0435\u0442\u0440\u0430\u0445"],[18.5,"\u043e\u0442"],[19.5,"\u0431\u043e\u043b\u044c\u0448\u043e\u0433\u043e"],[20.5,"\u0442\u0435\u0430\u0442\u0440\u0430"],[21.5,"."],[22.5,"_EOS_"]]},"major_label_policy":{"type":"object","name":"AllLabels","id":"p2807"}}}]}}]}}
+    </script>
+    <script type="text/javascript">
+      (function() {
+        const fn = function() {
+          Bokeh.safely(function() {
+            (function(root) {
+              function embed_document(root) {
+              const docs_json = document.getElementById('fb631930-6533-4705-88f2-55068df2e5c7').textContent;
+              const render_items = [{"docid":"c826aed6-abb3-4750-acbf-83b04c398509","roots":{"p2776":"e5a61a32-f746-40f8-8af3-9314f89aabaa"},"root_ids":["p2776"]}];
+              root.Bokeh.embed.embed_items(docs_json, render_items);
+              }
+              if (root.Bokeh !== undefined) {
+                embed_document(root);
+              } else {
+                let attempts = 0;
+                const timer = setInterval(function(root) {
+                  if (root.Bokeh !== undefined) {
+                    clearInterval(timer);
+                    embed_document(root);
+                  } else {
+                    attempts++;
+                    if (attempts > 100) {
+                      clearInterval(timer);
+                      console.log("Bokeh: ERROR: Unable to run BokehJS code because BokehJS library is missing");
+                    }
+                  }
+                }, 10, root)
+              }
+            })(window);
+          });
+        };
+        if (document.readyState != "loading") fn();
+        else document.addEventListener("DOMContentLoaded", fn);
+      })();
+    </script>
+  </body>
+</html>
